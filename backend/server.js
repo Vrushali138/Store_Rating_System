@@ -9,13 +9,8 @@ const ratingRoutes = require("./routes/ratingRoutes");
 
 const app = express();
 
-
 app.use(cors());
 app.use(express.json());
-
-console.log("authRoutes:", authRoutes);
-console.log("storeRoutes:", storeRoutes);
-console.log("ratingRoutes:", ratingRoutes);
 
 app.use("/api/auth", authRoutes);
 app.use("/api/stores", storeRoutes);
